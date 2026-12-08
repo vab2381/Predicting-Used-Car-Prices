@@ -42,4 +42,4 @@ Aggregate error falls on the held-out dataset, while large overestimates remain.
 
 ## Project materials
 
-- [Analysis notebook](used_car_price_estimation_EN.ipynb)
+- [English notebook overview](used_car_price_estimation_EN.ipynb)
