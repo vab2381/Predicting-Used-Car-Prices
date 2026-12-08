@@ -1,6 +1,6 @@
 # Predicting Used-Car Prices
 
-[Русская версия](README_RU.md) · [**Open the notebook**](used_car_price_estimation_EN.ipynb)
+[Русская версия](README_RU.md) · [**Full analysis in Russian**](used_car_price_estimation_RU.ipynb) · [English notebook overview](used_car_price_estimation_EN.ipynb)
 
 ## Business objective
 
