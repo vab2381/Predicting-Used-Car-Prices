@@ -1,6 +1,6 @@
-# Used Car Price Estimation
+# Predicting Used-Car Prices
 
-[Русская версия](README_RU.md)
+[Русская версия](README_RU.md) · [**Open the notebook**](used_car_price_estimation_EN.ipynb)
 
 ## Business objective
 
@@ -19,6 +19,10 @@ A tuned **CatBoostRegressor** was selected during development. The separate test
 | Modeled underpricing loss, sample total | RUB 16.75m | **RUB 19.30m** |
 
 The underpricing total depends on sample size and composition. It describes the notebook's calculation on a specific set of transactions.
+
+The notebooks include the saved results from the original run.
+
+![CatBoost feature importance using SHAP](results.png)
 
 ## Data and evaluation design
 
@@ -39,5 +43,3 @@ Aggregate error falls on the held-out dataset, while large overestimates remain.
 ## Project materials
 
 - [Analysis notebook](used_car_price_estimation_EN.ipynb)
-
-Public notebooks contain the calculation code. Summary results are reported above. Saved outputs and attachments are omitted from these copies.
